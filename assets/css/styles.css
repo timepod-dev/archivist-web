@@ -877,6 +877,11 @@ main:focus {
   color: #ffffff;
 }
 
+.download-badge {
+  display: inline-block;
+  margin-top: 24px;
+}
+
 /* Footer */
 
 .site-footer {
