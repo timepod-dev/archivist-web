@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "macpip": {
-      "url": "https://macpip.com/api/mcp/maker",
-      "description": "MacPip maker server: list and manage your Mac app listing on macpip.com"
-    }
-  }
-}
